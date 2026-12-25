@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://heal.rabiatsadiq.com/sitemap.xml
+Sitemap: https://rabiats.github.io/heal-site/sitemap.xml
