@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why race time predictors give different answers</title>
+<meta name="description" content="Most use one formula with a different number for getting tired. Try yours with four of them, and see why marathon guesses are often too fast.">
+<link rel="canonical" href="https://heal.rabiatsadiq.com/race-time-predictors.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Heal: Body &amp; Training">
+<meta property="og:title" content="Why race time predictors give different answers">
+<meta property="og:description" content="Most use one formula with a different number for getting tired. Try yours with four of them, and see why marathon guesses are often too fast.">
+<meta property="og:url" content="https://heal.rabiatsadiq.com/race-time-predictors.html">
+<meta property="og:image" content="https://heal.rabiatsadiq.com/og/race-time-predictors.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Why race time predictors give different answers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#bdb5da" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#2b2442" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="tools.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Why do race time predictors give different answers?",
+ "description": "Most use one formula with a different number for getting tired. Try yours with four of them, and see why marathon guesses are often too fast.",
+ "datePublished": "2026-12-24",
+ "dateModified": "2026-12-24",
+ "inLanguage": "en",
+ "image": "https://heal.rabiatsadiq.com/og/race-time-predictors.jpg",
+ "mainEntityOfPage": "https://heal.rabiatsadiq.com/race-time-predictors.html",
+ "author": {
+  "@type": "Organization",
+  "name": "Heal: Body & Training",
+  "url": "https://heal.rabiatsadiq.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Heal: Body & Training",
+  "url": "https://heal.rabiatsadiq.com/"
+ }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="haze">
+<header class="top">
+<a class="mark" href="index.html" aria-label="Heal, front page">heal</a>
+<nav aria-label="Main"><ul><li><a href="index.html#questions">Questions</a></li><li><a href="support.html">Help</a></li><li><a href="privacy.html">Privacy</a></li></ul></nav>
+</header>
+<main id="main" class="read">
+<article>
+<h1>Why do race time predictors give different answers?</h1>
+
+<p class="intro">Most of them use the same formula, but with a different number for how much you slow down over a longer distance. Up to a half marathon they land close together. For the marathon they’re often too fast. In one study, the formula with a k of 1.07 was at least 10 minutes too fast for about half the runners.</p>
+<p class="when">Checked on December 24, 2026.</p>
+<h2>Try it with your own time</h2>
+<div class="tool" id="race">
+<form class="row" autocomplete="off" hidden>
+<label for="from">A recent race<select id="from"><option value="5">5K</option><option value="10" selected>10K</option><option value="21.0975">Half marathon</option></select></label>
+<fieldset><legend>Your time</legend><div><label for="h">Hours<input class="time" id="h" inputmode="numeric" maxlength="2" value="0"></label><label for="m">Minutes<input class="time" id="m" inputmode="numeric" maxlength="2" value="55"></label><label for="s">Seconds<input class="time" id="s" inputmode="numeric" maxlength="2" value="00"></label></div></fieldset>
+<label for="to">The race ahead<select id="to"><option value="10">10K</option><option value="21.0975" selected>Half marathon</option><option value="42.195">Marathon</option></select></label>
+</form>
+<p class="note" id="says" role="status">A 10K in 0:55:00, turned into a half marathon.</p>
+<table class="num"><thead><tr><th scope="col">Number in the formula</th><th scope="col">Predicted time</th></tr></thead><tbody><tr><th scope="row">1.05</th><td>2:00:27</td></tr><tr><th scope="row">1.06</th><td>2:01:21</td></tr><tr><th scope="row">1.07</th><td>2:02:16</td></tr><tr><th scope="row">1.08</th><td>2:03:11</td></tr></tbody></table>
+<p class="note" id="long" hidden>For a marathon, treat all four as hopeful. See the study below.</p>
+</div>
+<p>The times are worked out on this page. Nothing you type is sent or saved.</p>
+<h2>The formula</h2>
+<p>New time = old time × (new distance ÷ old distance)<sup>k</sup></p>
+<p>Peter Riegel published it in 1981, after looking at record times. The small number k says how much a runner slows down as the race gets longer. With a k of 1 you’d hold the same pace forever. He gave about 1.05 to 1.08, depending on the runner. A calculator that uses 1.06 and one that uses 1.08 are both using his formula, and they still disagree.</p>
+<h2>What happened with real runners</h2>
+<p>Andrew Vickers and Emily Vertosick collected race times from 2,303 recreational runners. The formula did well up to a half marathon. For the marathon it was at least 10 minutes too fast for about half of the runners they tested it on, and 20 minutes or more too fast for nearly a quarter.</p>
+<p>Their own models did better. They used how many miles a week someone runs, and two earlier races instead of one.</p>
+<h2>Getting a more useful guess</h2>
+<ul><li>Start from a race that’s close in length to the next one. A half marathon says more about a marathon than a 5K does.</li><li>Use one from the last few months.</li><li>Look at your weekly miles. If they’re low for the distance, expect the slower end.</li><li>Think of a hot day or a hilly course as extra time. The formula knows about neither.</li><li>Plan your start around the slower end. You can speed up later.</li></ul>
+<div class="inheal"><h2>With Heal</h2><p>Heal shows a finish time as a range. It starts from a race or a very hard run in the last 16 weeks, and says which run that was. For the marathon, the range follows the study above, and Heal gives none if you’ve had fewer than 10 runs in 12 weeks. It’s an estimate, never a promise.</p></div>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5000509/">An empirical study of race times in recreational endurance runners</a>, Vickers and Vertosick, 2016. Their tests used k = 1.07, and other values gave the same conclusion</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/7235349/">Athletic records and human endurance</a>, Riegel, American Scientist, 1981. The values of k are taken from the study above, which cites him</li></ul></section>
+</article>
+<nav aria-labelledby="more"><h2 id="more">Other questions</h2><ul class="jump"><li><a href="muscle-rest.html">How does an app know which muscles are rested?</a></li><li><a href="same-heart-rate.html">Am I getting faster at the same heart rate?</a></li><li><a href="lab-results-iphone.html">My clinic isn’t in Apple Health. How do I keep my lab results on my iPhone?</a></li><li><a href="apple-health-without-watch.html">Can I use Apple Health without an Apple Watch?</a></li><li><a href="check-health-app-privacy.html">How can I check if a health app sends my data off my phone?</a></li></ul></nav>
+</main>
+</div>
+<footer class="foot">
+<nav aria-label="Bottom"><ul><li><a href="index.html">Front page</a></li><li><a href="support.html">Help</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="mailto:rabiat.dev@gmail.com">rabiat.dev@gmail.com</a></li></ul></nav>
+<p>Heal isn’t a medical device. It keeps and shows what you log. Talk to a doctor before you make a medical decision.</p>
+<p>This site sets no cookies, has no tracking and loads nothing from other sites. The people and numbers in the pictures are made up.</p>
+<p>Anatomy: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html">BodyParts3D</a>, © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/">CC Attribution 4.0 International</a>. Changed for Heal: colored, lit, split by muscle, and reshaped for the female figure. Letters: Urbanist, <a href="fonts/Urbanist-OFL.txt">SIL Open Font License 1.1</a>. Apple, iPhone, Apple Watch and Apple Health are trademarks of Apple Inc.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heal.rabiatsadiq.com/sitemap.xml
