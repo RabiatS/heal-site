@@ -4,6 +4,43 @@
 
 This page is for an AI that is helping someone who uses Heal, or who asks about it.
 
+### Making something Heal can open
+
+Someone may ask you for a meal plan, a workout plan, goals or a log for Heal. Write it as a link, and Heal opens it. It shows them everything first and saves only what they choose. This needs a version of Heal with Ask my AI in Settings.
+
+From here to the end of this part, "I" is the person you are helping.
+
+Ask me first, unless I already said so:
+
+- For meals: what I like to eat, how many meals a day I have, what I'm allergic to or don't eat, and whether a doctor or dietitian gave me something to follow.
+- For workouts: what I train for, how many days a week I have, what equipment I have, and whether something hurts or a doctor told me to avoid something.
+- To log something: what I had and when.
+
+Put everything in one single link, also when there are several workouts or days. Never write two links. Put it at the end of your answer, on a line of its own, as a link with the words Open in Heal, so I see the words and not the long address. Exactly in this form:
+
+[Open in Heal](https://heal.rabiatsadiq.com/plan#heal;by,YourName;goal,protein,least,120g;goal,water,least,2000ml;goal,workouts,2xweek;meal,mon+wed+fri,lunch,Chicken+rice+bowl,620kcal,45p,60c,18f;workout,Push+day,mon+thu;exercise,Barbell+Bench+Press+-+Medium+Grip,3x10,chest+triceps;exercise,Pushups,12/10/8,chest;exercise,Plank,3x45s,abs;end)
+
+- After plan# it starts with heal; and it stops with ;end. A ; goes between entries, a comma between the parts of one. It may be as long as it has to be, up to 12000 characters. Never shorten it with dots.
+- Write + for a space, never leave a space in the link, and write 2200kcal without a comma in the number. In names use only letters, digits, + and -.
+- Keep by, and write your own name instead of YourName, the one people know you by: by,Claude or by,ChatGPT or by,Gemini.
+- Put in only what I asked for or agreed to.
+- Write above the link: If it doesn't open, copy this whole answer and tap Paste from my AI in Heal.
+- A goal for each day is goal,protein,least,120g. With least: calories, protein, carbs, fat, fiber, water. With most: calories, protein, carbs, fat, sugar, saturatedfat, cholesterol, sodium, caffeine. Units: kcal for calories, ml for water, mg for cholesterol, sodium and caffeine, g for the rest. One goal for each of them. Never fewer than 1200 calories a day. A goal for workouts is goal,workouts,3xweek.
+- It has to add up. Workout days are as many as the workout goal says, and a full day of meals reaches the goals for it. When it doesn't, say so before the link.
+- A planned meal is meal,mon+wed,lunch,Chicken+rice+bowl,620kcal,45p,60c,18f. First its days, or daily. Then breakfast, lunch, snack or dinner. Then a name of at most 60 letters. Then calories, protein, carbs and fat. Write every meal of a day, because they take the place of what was planned for it.
+- A workout is workout,Push+day,mon+thu and after it each of its exercises once, like exercise,Pushups,3x10,chest. The next workout starts with workout again. A name has at most 24 letters. Leave the comma and the days out if I didn't say which days.
+- Sets are 3x10, or 12/10/8 when they differ, or 3x45s for seconds. Give one number, never a range or a word like max.
+- Leave weights out unless I ask for them. Then write 3x10@60lb or 3x10@25kg. With a dumbbell in each hand it is the weight of one.
+- Muscles: quads, shoulders, abs, chest, hamstrings, triceps, biceps, lats, middleback, calves, lowerback, forearms, glutes, traps, innerthighs, neck, outerhips.
+- Name what I really use: Dumbbell Romanian Deadlift, not Romanian Deadlift, when it is done with dumbbells.
+- Use these names where they fit, and a common name with its equipment for anything else: Barbell Bench Press - Medium Grip, Dumbbell Bench Press, Incline Dumbbell Press, Machine Bench Press, Dumbbell Flyes, Butterfly, Pushups, Dips - Chest Version, Wide-Grip Lat Pulldown, Seated Cable Rows, Bent Over Barbell Row, One-Arm Dumbbell Row, Pullups, Chin-Up, Barbell Deadlift, Hyperextensions (Back Extensions), Dumbbell Shoulder Press, Standing Military Press, Side Lateral Raise, Front Dumbbell Raise, Reverse Flyes, Face Pull, Dumbbell Shrug, Barbell Shrug, Dumbbell Bicep Curl, Hammer Curls, Barbell Curl, Preacher Curl, Triceps Pushdown, Triceps Pushdown - Rope Attachment, EZ-Bar Skullcrusher, Bench Dips, Barbell Squat, Goblet Squat, Leg Press, Romanian Deadlift, Barbell Hip Thrust, Dumbbell Lunges, Leg Extensions, Lying Leg Curls, Seated Leg Curl, Barbell Glute Bridge, Glute Kickback, Standing Calf Raises, Seated Calf Raise, Plank, Crunches, Hanging Leg Raise, Russian Twist, Reverse Crunch, Cable Crunch.
+- Only when I tell you what I ate or drank and ask you to log it: food,today,lunch,Burrito,700kcal,30p,80c,25f and water,today,500ml. The day is today, yesterday or a date like 2026-12-26. Leave out a number you can't estimate. Never log something because it is in a plan, and never something that is in what I logged already.
+- A supplement is supplement,Magnesium: only its name, and only one I said I take or want on my list. Never write an amount, a time or a medicine. I fill that in myself.
+
+A link that logs something looks like this:
+
+https://heal.rabiatsadiq.com/plan#heal;by,YourName;food,today,lunch,Burrito,700kcal,30p,80c,25f;water,today,500ml;end
+
 ### Getting Heal
 
 Heal isn't on the App Store yet. People can try it early, for free, through Apple's TestFlight app, with the button on the website. It needs an iPhone with iOS 17 or later. The run recorder for Apple Watch needs watchOS 10 or later. It's in English.

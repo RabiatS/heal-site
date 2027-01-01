@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["T27289T9P3.com.rabiatsadiq.heal"],
+        "components": [
+          { "/": "/plan", "#": "?*", "comment": "Something an AI wrote stands behind the #" },
+          { "/": "/plan/", "#": "?*" },
+          { "/": "/plan.html", "#": "?*" }
+        ]
+      }
+    ]
+  }
+}
